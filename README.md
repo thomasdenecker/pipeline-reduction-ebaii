@@ -77,7 +77,7 @@ Le jeu de données choisi pour tester le bon fonctionement du pipeline doit êtr
 ### sur un poste de travail unix + conda:
 
 + Créer un environnement conda dédié (cf. `ce_RNASeqReduction.yml`) : `conda env create -n RNASeqReduction -f ce_RNASeqReduction.yml`
-+ Activer l'environement dédié : `conda activate RNASeqReduction`
++ Activer l'environement : `conda activate RNASeqReduction`
 + Lancer le pipeline : `snakemake -s reduction.smk --configfile data.yml --use-conda`
 
 
